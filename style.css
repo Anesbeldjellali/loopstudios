@@ -1,0 +1,142 @@
+:root{
+    --white: hsl(0, 0%, 100%);
+    --black: hsl(0, 0%, 0%);
+    --gray: hsl(0, 0%, 85%)
+}
+*{box-sizing: border-box; margin: 0; padding: 0;}
+body{font-family: Arial, Helvetica, sans-serif; font-size: 15px;}
+header{
+    background: 
+    url(image-hero.jpg);
+    background-size: cover; padding: 50px 0 100px 0;
+}
+.container{padding: 0 8%;}
+.head{
+    display: flex; justify-content: space-between;
+    align-items: center; padding-bottom: 50px;
+}
+ul{display: flex;}
+li{list-style: none; padding-right: 25px;}
+li:last-child{padding-right: 0;}
+a{
+    color: var(--white); text-decoration: none; 
+    padding-bottom: 5px;
+}
+a:hover{border-bottom: 1px solid var(--white);}
+#menu,#close{display: none; cursor: pointer;}
+h1{
+    color: var(--white); font-size: 70px; letter-spacing: 4px;
+    border: 2px solid var(--white); padding: 30px 40px;
+    width: 65%; margin-top: 40px; font-weight: 100; line-height: 70px;
+}
+main{padding: 150px 0 100px 0;}
+.main-head{position: relative; margin-bottom: 150px;}
+.empty{
+    background: url(image-interactive.jpg);
+    background-size: cover; height: 509px;  width: 70%;
+}
+.desc{
+    background: var(--white);
+    color: var(--black); padding: 40px 40px 0 70px; 
+    right: -50px; width: 50%; position: absolute; bottom: 0;
+}
+h2{
+    font-size: 45px; margin-bottom: 30px;
+    font-weight: 100; letter-spacing: 3px;
+}
+.desc p{color: var(--black); line-height: 25px;}
+h3{
+    font-size: 45px; color: var(--black);
+    font-weight: 100; letter-spacing: 2px;
+}
+button{
+    padding: 10px 30px; cursor: pointer; background: transparent;
+    border: 1px solid var(--black); font-weight: 700;
+    letter-spacing: 3px; transition: all .5s ease;
+}
+button:hover{background: var(--black); color: var(--white)}
+.creation{
+    display: grid; gap: 20px; padding: 40px 0 100px 0;
+    grid-template-columns: repeat(4, 1fr);
+}
+.creation div{
+    height: 450px; width: 256px; position: relative; 
+    cursor: pointer; transition: all .2s ease;
+}
+.div1{background: url(image-deep-earth.jpg);}
+.div2{background: url(image-night-arcade.jpg);}
+.div3{background: url(image-soccer-team.jpg);}
+.div4{background: url(image-grid.jpg);}
+.div5{background: url(image-from-above.jpg);}
+.div6{background: url(image-pocket-borealis.jpg);}
+.div7{background: url(image-curiosity.jpg);}
+.div8{background: url(image-fisheye.jpg);}
+.creation div:hover{
+    filter: opacity(0.8);
+}
+.creation div span{
+    color: var(--white); font-size: 25px; font-weight: 100;
+    position: absolute; bottom: 25px;
+    left: 40px; letter-spacing: 5px;
+}
+.creation .sec{display: none;}
+footer{background: var(--black);}
+footer .container{
+    display: flex; justify-content: space-between;
+    align-items: center; padding: 50px 8%; 
+}
+footer img{margin-bottom: 30px;}
+.right img{padding: 10px; cursor: pointer; transition: all .5s ease;}
+.right img:hover{transform: scale(1.2);}
+footer p{color: var(--gray);}
+
+
+@media(max-width:768px){
+    .container{padding: 0 4%;}
+    header{background: url(image-hero-mobile.jpg) center/cover no-repeat;}
+    .head img{z-index: 9999;}
+    #menu{display: inline-block;}
+    #close{z-index: 9999;}
+    .head ul{
+        display: none; position: absolute; 
+        background: var(--black); text-align: start;
+        top: 0; left: 0; padding: 200px 100% 200px 4%;
+    }
+    .head ul li{padding: 10px;}
+    .head ul li a{font-size: 20px; color: var(--gray);}
+    h1{font-size: 30px; width: 100%;margin: 100px 0; line-height: 55px;}
+    .main-head{position:static; margin-bottom: 150px;}
+    .empty{
+        background: url(image-interactive-mobile.jpg) center no-repeat;
+        background-size: cover; height: 309px;  width: 100%;
+    }
+    .desc{
+        color: var(--black); padding: 0 40px; text-align: center;
+        width: 100%; position: static; margin-top: 40px;
+    }
+    h2{
+        font-size: 25px; margin-bottom: 20px;
+        font-weight: 100; letter-spacing: 4px;
+    }
+    .desc p{color: var(--black); line-height: 20px;}
+    .fir{display: none;}
+    main .head{display: block;}
+    h3{text-align: center; font-size: 25px;}
+    .creation{
+    display: grid; padding: 0 4%;
+    grid-template-columns: repeat(1, 1fr);
+    }
+    .creation div{height: 150px; width: 100%;}
+    .div1{background: url(image-deep-earth-mobile.jpg)center/cover no-repeat;}
+    .div2{background: url(image-night-arcade-mobile.jpg)center/cover no-repeat;}
+    .div3{background: url(image-soccer-team-mobile.jpg)center/cover no-repeat;}
+    .div4{background: url(image-grid-mobile.jpg)center/cover no-repeat;}
+    .div5{background: url(image-from-above-mobile.jpg)center/cover no-repeat;}
+    .div6{background: url(image-pocket-borealis-mobile.jpg)center/cover no-repeat;}
+    .div7{background: url(image-curiosity-mobile.jpg)center/cover no-repeat;}
+    .div8{background: url(image-fisheye-mobile.jpg) center/cover no-repeat;}
+    .creation .sec{margin: 30px 0; width: 50%; justify-self: center; display: block;}
+    footer .container ,ul{display: block; text-align: center;}
+    footer ul li{padding: 10px;}
+    footer ul li:last-child{margin-bottom: 20px;}
+}    
